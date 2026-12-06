@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized keycap + lightning/cursor glyph -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M30,32h48c3.3,0 6,2.7 6,6v32c0,3.3 -2.7,6 -6,6H30c-3.3,0 -6,-2.7 -6,-6V38C24,34.7 26.7,32 30,32z" />
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M36,42h8v6h-8zM48,42h8v6h-8zM60,42h12v6H60zM34,52h10v6H34zM48,52h10v6H48zM62,52h12v6H62zM40,62h28v6H40z" />
+</vector>

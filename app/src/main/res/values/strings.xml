@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickType</string>
+    <string name="subtitle_tagline">Sentence Sprint</string>
+    <string name="best_wpm_format">Best: %d WPM</string>
+    <string name="input_hint">Start typing the sentence above…</string>
+    <string name="tap_to_type">Tap here to type</string>
+    <string name="restart_round">Restart</string>
+    <string name="finish_round">Finish</string>
+    <string name="play_again">Play Again</string>
+    <string name="round_complete">Round Complete!</string>
+    <string name="new_best_badge">NEW PERSONAL BEST</string>
+    <string name="label_wpm">WPM</string>
+    <string name="label_accuracy">Accuracy</string>
+    <string name="label_time">Time</string>
+    <string name="label_left">Left</string>
+    <string name="label_streak">Streak</string>
+    <string name="label_sentences">Sentences</string>
+    <string name="haptic_on">Haptics On</string>
+    <string name="haptic_off">Haptics Off</string>
+</resources>
